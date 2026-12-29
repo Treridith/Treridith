@@ -1,7 +1,7 @@
 # Aditya Choudhary
 
 - 👋 Hi, I’m Aditya Choudhary
-- 🌱 Currently an Undergrad at IIIT,Delhi
+- 🌱 Graduate from IIIT,Delhi
 
 ## Stats
 
